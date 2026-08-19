@@ -26,6 +26,8 @@
         "LabradorLocation=/labrador/",
         "FRONTEND_PORT=5173",
         "BACKEND_PORT=5222",
-        "SERVER_IP=0.0.0.0"
+        "SERVER_IP=0.0.0.0",
+        "Kiosk__LauncherEnabled=false",
+        "Pug=false"
     ]
 }
