@@ -28,6 +28,6 @@
         "BACKEND_PORT=5222",
         "SERVER_IP=0.0.0.0",
         "Kiosk__LauncherEnabled=false",
-        "Pug=false"
+        "PugSettingsEnabled=false"
     ]
 }
